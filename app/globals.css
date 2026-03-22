@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a1a;
+  --foreground: #e2e8f0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}
+
+.cosmic-card {
+  background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+  border: 1px solid #4c1d95;
+  border-radius: 12px;
+}
+
+.alien-card-green {
+  border-color: #16a34a;
+  background: linear-gradient(135deg, #052e16 0%, #0a0a1a 100%);
+}
+
+.alien-card-yellow {
+  border-color: #ca8a04;
+  background: linear-gradient(135deg, #1c1500 0%, #0a0a1a 100%);
+}
+
+.alien-card-red {
+  border-color: #dc2626;
+  background: linear-gradient(135deg, #1c0000 0%, #0a0a1a 100%);
+}
+
+.difficulty-dot-green { background-color: #16a34a; }
+.difficulty-dot-yellow { background-color: #ca8a04; }
+.difficulty-dot-red { background-color: #dc2626; }
+
+.stars {
+  background-image: 
+    radial-gradient(1px 1px at 10% 20%, white 0%, transparent 100%),
+    radial-gradient(1px 1px at 30% 60%, rgba(255,255,255,0.7) 0%, transparent 100%),
+    radial-gradient(1px 1px at 50% 10%, rgba(255,255,255,0.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 70% 80%, white 0%, transparent 100%),
+    radial-gradient(1px 1px at 85% 40%, rgba(255,255,255,0.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 20% 90%, rgba(255,255,255,0.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 60% 50%, rgba(255,255,255,0.8) 0%, transparent 100%),
+    radial-gradient(2px 2px at 90% 15%, rgba(255,255,255,0.3) 0%, transparent 100%);
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(139, 92, 246, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.8); }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

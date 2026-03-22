@@ -1,0 +1,41 @@
+=== איך להוסיף תמונות לגזעים ===
+
+1. סרקו את הקלפים שברשותכם (צד הפנים של כל קלף גזע)
+   אפשר גם לצלם עם הטלפון - רזולוציה של 400x400 מספיקה
+
+2. שמרו כל תמונה בתיקיה זו (/public/aliens/) עם שם הקובץ:
+   {id_של_הגזע}.jpg
+   לדוגמה: virus.jpg, zombie.jpg, amoeba.jpg
+
+3. האפליקציה תציג את התמונה אוטומטית!
+   אם אין תמונה - יוצג placeholder גרפי צבעוני
+
+=== רשימת ID-ים לפי שם ===
+
+Base Game:
+amoeba.jpg, anti-matter.jpg, barbarian.jpg, chosen.jpg, clone.jpg
+crystal.jpg, dictator.jpg, diplomat.jpg, empath.jpg, filch.jpg
+fodder.jpg, foresight.jpg, gambler.jpg, ghost.jpg, grudge.jpg
+hate.jpg, human.jpg, kamikaze.jpg, leviathan.jpg, loser.jpg
+macron.jpg, masochist.jpg, miser.jpg, mirror.jpg, mutant.jpg
+oracle.jpg, outlaw.jpg, pacifist.jpg, parasite.jpg, philanthropist.jpg
+plague.jpg, plant.jpg, pusher.jpg, remora.jpg, reserve.jpg
+sorcerer.jpg, spawn.jpg, spy.jpg, tick-tock.jpg, trader.jpg
+tripler.jpg, vacuum.jpg, virus.jpg, void.jpg, vulch.jpg
+warpish.jpg, will.jpg, witch.jpg, zombie.jpg
+
+Cosmic Incursion:
+calculator.jpg, changeling.jpg, citadel.jpg, companion.jpg, deuce.jpg
+ethic.jpg, freak.jpg, hacker.jpg, horde.jpg, insect.jpg
+laser.jpg, leecher.jpg, loathing.jpg, mind.jpg, observer.jpg
+reincarnator.jpg, schizoid.jpg, seeker.jpg, shadow.jpg, wraith.jpg
+
+Cosmic Conflict:
+assassin.jpg, beserker.jpg, boomerang.jpg, cavalry.jpg, chronos.jpg
+cudgel.jpg, disease.jpg, doppelganger.jpg, greedling.jpg, healer.jpg
+juggler.jpg, machine.jpg, mentor.jpg, mutineer.jpg, negotiator.jpg
+nomad.jpg, rebel.jpg, strongarm.jpg
+
+... (ועוד - ראו lib/aliens.ts לרשימה מלאה)
+
+תהנו! 🛸
